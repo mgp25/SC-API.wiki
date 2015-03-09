@@ -7,6 +7,16 @@
 | **Snapchat Legal** | **Setup Guide** | **Technical Documentation** | **Commit history and Snapchat updates** |
 | ------------- | ------------- | ------------- | ------------- |
 | ![legal](https://github.com/snowplow/snowplow/wiki/images/help.png)| ![setup](https://github.com/snowplow/snowplow/wiki/images/tools.png) | ![technical](https://github.com/snowplow/snowplow/wiki/images/database.png) | ![commit](https://github.com/snowplow/snowplow/wiki/images/users.png)
-|  [Snapchat legal](https://www.snapchat.com/terms)  | [Dependencies]() | [Technical info.]() |[Updates log]() |
+|  [Snapchat legal](https://www.snapchat.com/terms)  | [Dependencies]() | [Technical info.]() |[Updates log](https://github.com/mgp25/Snap-API/commits/master) |
 | Snapchat Legal. Contains all terms and conditions. | All the things you need to make Snapchat works | Detailed technical documentation about how Snapchat works. | Detailed information about code modifications and Snapchat updates
 
+* **[Snap API Documentation](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation)**
+  * **[Getting started](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-started)**
+    * [Account registration](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#account-registration)
+    * [Logging in](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#logging-in)
+    * [Sending Snaps](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#sending-snaps)
+    * [Setting a story](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#setting-a-story)
+    * [Getting your friends stories](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-your-friend-list)
+    * [Getting snaps](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-snaps)
+    * [Getting Friends Stories](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-friends-stories)
+    * [Adding / Deleting a friend](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#adding--deleting-a-friend)
