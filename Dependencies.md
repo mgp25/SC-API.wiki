@@ -1,4 +1,4 @@
-In order to make this API work, you will need php-curl and php-gd.
+In order to make this API work, you will need php-curl, php-gd, php-zip and php-mcrypt.
 
 Be sure to search in internet before asking in the issue tracker.
 
