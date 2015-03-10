@@ -7,6 +7,8 @@ Be sure to search in internet before asking in the issue tracker.
 ```
 sudo apt-get install php5-gd
 sudo apt-get install php5-curl
+sudo apt-get install php5-mcrypt
+sudo apt-get install php5-zip
 sudo service apache2 restart
 ```
 
@@ -15,6 +17,8 @@ sudo service apache2 restart
 ```
 sudo port install php5-gd
 sudo port install php-curl
+sudo port install php5-mcrypt
+sudo port install php5-zip
 ```
 
 ### Windows
