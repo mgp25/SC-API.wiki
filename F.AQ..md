@@ -1,7 +1,7 @@
 Please read this if you have a question, it might have been answered before.
 
 ## Index
-1. [Snaps aren't downloading in 'snaps' folder](https://github.com/mgp25/WhatsAPI-Official/wiki/Frequently-asked-questions#registration-no_routes-and-bad_param-issue)
+1. [Snaps aren't downloading in 'snaps' folder](https://github.com/mgp25/Snap-API/wiki/F.AQ.#snaps-arent-downloading-in-snaps-folder)
 
 ## Snaps aren't downloading in 'snaps' folder
 
