@@ -2,6 +2,8 @@
 
 ![snapwiki](http://cl.ly/image/0q083S0W011P/snap_tr.png)
 
+Do you have a question? See if it's answered in the [FAQ!](https://github.com/mgp25/Snap-API/wiki/Frequently-asked-questions)
+
 ## Quick Navigation
 
 | **Snapchat Legal** | **Setup Guide** | **Technical Documentation** | **Commit history and Snapchat updates** |
