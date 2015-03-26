@@ -88,6 +88,15 @@ $sendTo = array(); // Single or multiple recipients
 $snapchat->send($imagePath, $sendTo, "this is a test :D", 10);
 ```
 
+## Sending a message
+
+```php
+$message = 'Hello from Snap-API';
+$to = 'username';
+
+$snapchat->sendMessage($to, $msg);
+```
+
 ## Setting a story
 
 Remember that videos **must** be less or equal 10 seconds duration.
