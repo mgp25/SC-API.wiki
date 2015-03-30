@@ -73,7 +73,7 @@ $debug = false; // Set this to true if you want to see all outgoing requests and
 $snapchat = new Snapchat($username, $debug);
 
 //Login to Snapchat with your username and password
-$snapchat->login($username, $password);
+$snapchat->login($password);
 ```
 
 If you want to use an existing session, for example your mobile device session (so you don't need to login again), you need to set `$auth_token`, you can capture that token from your device using any proxy.
