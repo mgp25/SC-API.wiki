@@ -70,7 +70,7 @@ $username = ""; // Your snapchat username
 $password = ""; // Your snapchat password
 $debug = false; // Set this to true if you want to see all outgoing requests and responses from server
 
-$snapchat = new Snapchat($username, $auth_token, $debug);
+$snapchat = new Snapchat($username, $debug);
 
 //Login to Snapchat with your username and password
 $snapchat->login($username, $password);
