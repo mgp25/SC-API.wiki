@@ -147,3 +147,12 @@ $snapchat->addFriend($username);
 ```php
 $snapchat->deleteFriend($username);
 ```
+
+## Find friends
+
+```php
+$friends = array(
+    "Snap API" => "123456789"
+);
+$snapchat->findFriends($friends);
+```
