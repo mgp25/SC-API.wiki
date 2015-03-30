@@ -23,3 +23,4 @@ Do you have a question? See if it's answered in the [FAQ!](https://github.com/mg
     * [Getting snaps](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-snaps)
     * [Getting Friends Stories](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-friends-stories)
     * [Adding / Deleting a friend](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#adding--deleting-a-friend)
+    * [Find friends](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#find-friends)
