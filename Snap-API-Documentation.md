@@ -76,8 +76,6 @@ $snapchat = new Snapchat($username, $debug);
 $snapchat->login($password);
 ```
 
-If you want to use an existing session, for example your mobile device session (so you don't need to login again), you need to set `$auth_token`, you can capture that token from your device using any proxy.
-
 ## Sending Snaps
 
 ```php
