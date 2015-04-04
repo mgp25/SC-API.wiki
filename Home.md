@@ -24,3 +24,8 @@ Do you have a question? See if it's answered in the [FAQ!](https://github.com/mg
     * [Getting Friends Stories](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-friends-stories)
     * [Adding / Deleting a friend](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#adding--deleting-a-friend)
     * [Find friends](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#find-friends)
+  * **[Events / Analytics](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#events--analytics)**
+    * [Open App event](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#open-app)
+    * [Close App event](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#close-app)
+  * **[Other settings](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#other-settings)**
+    * [Setting a proxy](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#setting-a-proxy)
