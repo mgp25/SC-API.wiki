@@ -154,3 +154,29 @@ $friends = array(
 );
 $snapchat->findFriends($friends);
 ```
+
+# Events / Analytics
+
+## Open App
+
+When you have the `auth-<username>.dat` you can call `openAppEvent()`
+```php
+$snapchat->openAppEvent();
+```
+
+## Close App
+
+If you are not logging out, you should send close app event:
+```php
+$snapchat->closeAppEvent();
+```
+
+# Other settings
+
+## Setting a proxy
+
+You can set an http proxy by doing this:
+```php
+$myProxy = "http://myproxy.com:8080";
+$snapchat->setProxyServer($myProxy);
+```
