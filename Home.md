@@ -29,3 +29,5 @@ Do you have a question? See if it's answered in the [FAQ!](https://github.com/mg
     * [Close App event](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#close-app)
   * **[Other settings](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#other-settings)**
     * [Setting a proxy](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#setting-a-proxy)
+  * **[Technical info.]**
+    * [Using proxy to capture data](https://github.com/mgp25/Snap-API/wiki/How-to-use-proxy)
