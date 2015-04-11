@@ -58,4 +58,4 @@ And search for `auth_token`
 
 **Note:** In iPhone we are still researching for getting its auth and token.
 
-Once you have the `auth_token` (form an android device). You can create a file in `Snap-API/src` folder called `auth-<Your Username>.dat`. And you can log in to your account directly.
+Once you have the `auth_token` (from an android device). You can create a file in `Snap-API/src` folder called `auth-<Your Username>.dat`. And you can log in to your account directly.
