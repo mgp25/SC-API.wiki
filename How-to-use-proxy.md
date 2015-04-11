@@ -36,7 +36,7 @@ Go to Settings -> Security -> Credential Storage, and select "Install from stora
 
 ![androidcert](https://mitmproxy.org/doc/certinstall/android-settingssecurityuserinstalledca.png)
 
-## Using mitmproxy (sniffing auth_token from out device)
+## Using mitmproxy (sniffing auth_token from device)
 
 Run mitmproxy in your computer:
 
