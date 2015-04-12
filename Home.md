@@ -31,3 +31,4 @@ Do you have a question? See if it's answered in the [FAQ!](https://github.com/mg
     * [Setting a proxy](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#setting-a-proxy)
   * **[Technical info.]()**
     * [Using proxy to capture data](https://github.com/mgp25/Snap-API/wiki/How-to-use-proxy)
+    * [API v2 Research](https://github.com/mgp25/Snap-API/wiki/API-v2-Research)
