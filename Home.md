@@ -16,6 +16,7 @@ Do you have a question? See if it's answered in the [FAQ!](https://github.com/mg
   * **[Getting started](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#getting-started)**
     * [Account registration](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#account-registration)
     * [Logging in](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#logging-in)
+    * [Setting a Gmail account](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#setting-a-gmail-account)
     * [Sending Snaps](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#sending-snaps)
     * [Sending a message](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#sending-a-message)
     * [Setting a story](https://github.com/mgp25/Snap-API/wiki/Snap-API-Documentation#setting-a-story)
