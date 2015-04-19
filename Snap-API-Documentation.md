@@ -68,29 +68,15 @@ Error code: 401
 ```php
 $username = ""; // Your snapchat username
 $password = ""; // Your snapchat password
+$gEmail   = ""; // Gmail account
+$gPasswd  = ""; // Gmail account password
 $debug = false; // Set this to true if you want to see all outgoing requests and responses from server
 
-$snapchat = new Snapchat($username, $debug);
+$snapchat = new Snapchat($username, $gEmail, $gPasswd, $debug);
 
 //Login to Snapchat with your username and password
 $snapchat->login($password);
 ```
-
-
-## Setting a Gmail account
-
-In order to make this API work, we provide some default accounts, in case this fails, you need to provide the data of one gmail account.
-
-```php
-$snapchat = new Snapchat($username, $debug);
-$snapchat->setGmailData($gEmail, $gPasswd);
-
-$snapchat->login($password);
-```
-
-Where `$gEmail` and  `$gPasswd` are your data of a gmail account.
-
-Reference: [Issue #85](https://github.com/mgp25/Snap-API/issues/85)
 
 ## Sending Snaps
 
