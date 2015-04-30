@@ -1,8 +1,8 @@
 Please read this if you have a question, it might have been answered before.
 
 ## Index
-1. [Snaps aren't downloading in 'snaps' folder](https://github.com/mgp25/Snap-API/wiki/F.AQ.#snaps-arent-downloading-in-snaps-folder)
-2. [BadAuthentication](https://github.com/mgp25/Snap-API/wiki/F.AQ.#badauthentication)
+1. [Snaps aren't downloading in 'snaps' folder](https://github.com/mgp25/Snap-API/wiki/Frequently-asked-questions#snaps-arent-downloading-in-snaps-folder)
+2. [BadAuthentication](https://github.com/mgp25/Snap-API/wiki/Frequently-asked-questions#badauthentication)
 
 ## Snaps aren't downloading in 'snaps' folder
 
