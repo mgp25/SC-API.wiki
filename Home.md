@@ -1,6 +1,6 @@
 #Welcome to the Snap API wiki!
 
-![snapwiki](http://cl.ly/image/0q083S0W011P/snap_tr.png)
+![snapwiki](http://cl.ly/image/2F2A280m1M2a/rsz_snap.png)
 
 Do you have a question? See if it's answered in the [FAQ!](https://github.com/mgp25/Snap-API/wiki/Frequently-asked-questions)
 
