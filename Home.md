@@ -1,6 +1,6 @@
 #Welcome to the SnAPI Chat wiki!
 
-![snapwiki](http://cl.ly/image/2F2A280m1M2a/rsz_snap.png)
+![snapwiki](http://cl.ly/image/3v2i0C1f2Q3Z/1431454520.png)
 
 Do you have a question? See if it's answered in the [FAQ!](https://github.com/mgp25/Snap-API/wiki/Frequently-asked-questions)
 
