@@ -1,0 +1,26 @@
+# 18, Sept 2015
+## Login issues (get attestation)
+
+```
+Heya,
+
+Another little issue has popped up. How nice is that... ugh
+
+It appears that if you try to login, it might fail, 5 times or so before you can actually get in.
+
+I'm looking into this, but haven't got a fix in mind yet.
+
+Cheers
+```
+
+Liam Cottle:
+
+```
+I'm in the process of testing some changes to the internal code, because the internal bytes I've been using don't work properly anymore.
+
+I've implemented some of Google's internal GPU code, which appears to have fixed the issue in Casper, and am still in the process of testing this on the servers.
+
+Once I see it works properly, I'll push it to the live servers, and logins will work for you again.
+
+Until then, there's not much any of you can do sorry
+```
