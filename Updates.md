@@ -1,4 +1,4 @@
-# 18, Sept 2015
+# 18, Sept. 2015
 ## Login issues (get attestation)
 
 ```
