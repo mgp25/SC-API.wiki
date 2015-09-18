@@ -1,6 +1,8 @@
 # 18, Sept. 2015
 ## Login issues (get attestation)
 
+**Update:** Everything its working again :smile: 
+
 ```
 Heya,
 
