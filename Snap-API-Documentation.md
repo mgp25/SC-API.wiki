@@ -1,4 +1,18 @@
 # Getting Started
+## Get Casper API token
+
+This will be required in order to make this API works.
+
+Go to https://clients.casper.io/login.php and create an account. Once you have created an account go to "Projects" and create a new project.
+
+![projects](http://s2.postimg.org/r7olutpah/projects.png)
+
+Now you will have your project with your API Key and API Secret.
+
+![api](http://s2.postimg.org/vi39qeudl/api.png)
+
+You will need to set this data in the constructor.
+
 ## Account registration
 
 Use `registerTool.php` https://github.com/mgp25/Snap-API/blob/master/examples/registerTool.php
