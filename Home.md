@@ -14,6 +14,7 @@ Do you have a question? See if it's answered in the [FAQ!](https://github.com/mg
 
 * **[SnAPI Chat Documentation](https://github.com/mgp25/SnAPI-Chat/wiki/Snap-API-Documentation)**
   * **[Getting started](https://github.com/mgp25/SnAPI-Chat/wiki/Snap-API-Documentation#getting-started)**
+    * [Get Casper API Token](https://github.com/mgp25/SC-API/wiki/Snap-API-Documentation#get-casper-api-token)
     * [Account registration](https://github.com/mgp25/SnAPI-Chat/wiki/Snap-API-Documentation#account-registration)
     * [Logging in](https://github.com/mgp25/SnAPI-Chat/wiki/Snap-API-Documentation#logging-in)
     * [Setting a Gmail account](https://github.com/mgp25/SnAPI-Chat/wiki/Snap-API-Documentation#setting-a-gmail-account)
