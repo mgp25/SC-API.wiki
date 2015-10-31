@@ -1,3 +1,16 @@
+# 31, Oct. 2015
+## Snapchat's new privacy policy
+
+An update to the Snapchat Terms of Service indicates that Snapchat has the rights to reproduce, modify and republish your photos and save those photos to Snapchat’s servers, specifically in relation to the ‘Live Story’ feature.
+
+“You grant Snapchat a world-wide, perpetual, royalty-free, sublicensable, and transferable license to host, store, use, display, reproduce, modify, adapt, edit, publish, create derivative works from, publicly perform, broadcast, distribute, syndicate, promote, exhibit, and publicly display that content in any form and in any and all media or distribution methods,” the Terms of Service state.
+
+Keep your privacy safe!
+
+Regards.
+
+_mgp25_
+
 # 18, Sept. 2015
 ## Login issues (get attestation)
 
